@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Talented Designs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="index.html" aria-label="Talented Designs home">
+      <span class="brand-mark"><img src="image.png" alt="Talented Designs logo"></span>
+      <span class="brand-text">
+        <span class="brand-name">Talented Designs</span>
+        <span class="brand-tagline">Where Ideas Become Art.</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <button class="toggle-btn" id="toggleBtn" type="button">🌙 Dark</button>
+      <button class="hamburger" id="hamburgerBtn" type="button"
+              aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="page-kicker">Talented Designs</p>
+      <h1>Portfolio</h1>
+      <p>A collection of web, graphic design, and digital marketing projects.</p>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <div class="section-heading">
+        <h2>My Projects</h2>
+        <p>Choose a category to filter the projects.</p>
+      </div>
+
+      <div class="filter-buttons" role="group" aria-label="Filter portfolio projects">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button class="filter-btn" type="button" data-filter="graphic" aria-pressed="false">Graphic Design</button>
+        <button class="filter-btn" type="button" data-filter="marketing" aria-pressed="false">Digital Marketing</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card" data-category="web">
+          <div class="portfolio-thumb gradient-1" aria-hidden="true">🛒</div>
+          <div class="portfolio-info">
+            <h3>Simple Shop</h3>
+            <p>A clean shop layout with product cards and a cart interface.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">HTML</span>
+              <span class="portfolio-tag">CSS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="web">
+          <div class="portfolio-thumb gradient-5" aria-hidden="true">📰</div>
+          <div class="portfolio-info">
+            <h3>Blog Layout</h3>
+            <p>A responsive blog template with clear typography and content cards.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">HTML</span>
+              <span class="portfolio-tag">CSS</span>
+              <span class="portfolio-tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="graphic">
+          <div class="portfolio-thumb gradient-4" aria-hidden="true">🎨</div>
+          <div class="portfolio-info">
+            <h3>Brand Redesign</h3>
+            <p>A visual identity concept with a logo, colours, and typography.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">Graphic Design</span>
+              <span class="portfolio-tag">Branding</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="marketing">
+          <div class="portfolio-thumb gradient-6" aria-hidden="true">📈</div>
+          <div class="portfolio-info">
+            <h3>Digital Marketing Strategy</h3>
+            <p>A campaign concept for helping a brand reach the right audience and grow online.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">Strategy</span>
+              <span class="portfolio-tag">Digital Marketing</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      </section>
+
+    <section class="page-cta" id="contact">
+      <h2>Need a website?</h2>
+      <p>See the web development services we offer.</p>
+      <a class="contact-btn" href="services.html">Explore Services</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html">
+          <img src="image.png" alt="">
+          <span>Talented Designs</span>
+        </a>
+        <p class="footer-slogan">Where Ideas Become Art.</p>
+        <p class="footer-description">Websites and digital experiences built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="footer-column">
+        <h2>Quick Links</h2>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <div class="footer-column">
+        <h2>Services</h2>
+        <a href="services.html#services">Website Design</a>
+        <a href="services.html#services">JavaScript Development</a>
+        <a href="services.html#services">Responsive Design</a>
+        <a href="services.html#services">Graphic Design</a>
+        <a href="services.html#services">Digital Marketing</a>
+      </div>
+      <div class="footer-column">
+        <h2>Contact</h2>
+        <p>Have an idea for a design?</p>
+        <p>Address: 1 Laba Street</p>
+        <p>Email: <a href="mailto:ibtalented15@gmail.com">ibtalented15@gmail.com</a></p>
+        <p>Phone: <a href="tel:+2349135518971">2349135518971</a></p>
+        <a class="footer-contact-link" href="index.html#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Talented Designs. All rights reserved.</p>
+      <div class="footer-social" aria-label="Social media links">
+        <a href="https://web.facebook.com/profile.php?id=61580272684517" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/Ibtalented15" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.instagram.com/iamibtalented/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+    <div class="fab-container" id="fabContainer">
+    <a class="fab-option fab-instagram" href="https://www.instagram.com/iamibtalented/"
+       target="_blank" rel="noopener noreferrer" aria-label="Open example Instagram profile">
+      📸 Instagram
+    </a>
+    <a class="fab-option fab-whatsapp" href="https://wa.me/2349135518971"
+       target="_blank" rel="noopener noreferrer" aria-label="Open example WhatsApp chat">
+      💬 WhatsApp
+    </a>
+    <button class="fab-main" id="fabMain" type="button"
+            aria-label="Open social media links" aria-expanded="false">+</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
